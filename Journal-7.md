@@ -1,0 +1,1 @@
+Algorithmic art that I will create in this class might be circles that are put together to make spirals or just different shapes that form a design. Circles, squares, triangles, and rectangles can all be used to make algorithmic art.   
